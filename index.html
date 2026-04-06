@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teste Tecnico Frontend - EdTech</title>
+    <meta
+      name="description"
+      content="Pagina de teste tecnico com componentes interativos, acessiveis e responsivos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" aria-labelledby="hero-title">
+      <div class="hero-lines" aria-hidden="true"></div>
+      <div class="hero-content container">
+        <div class="hero-copy reveal">
+          <h1 id="hero-title">Lorem ipsum dolor, sit <span>amet</span></h1>
+          <p>
+            It is a long established fact that a reader will be distracted by
+            the readable content of a page when looking at its layout.
+          </p>
+          <a class="btn btn-primary" href="#conteudo">Lorem Ipsum</a>
+        </div>
+
+        <figure
+          class="hero-visual reveal"
+          aria-label="Ilustracao da plataforma"
+        >
+          <img
+            src="assets/Container.png"
+            alt="Tela de dashboard"
+            loading="eager"
+          />
+        </figure>
+      </div>
+    </header>
+
+    <main id="conteudo" class="page-content">
+      <section
+        class="video-block container reveal"
+        aria-labelledby="video-title"
+      >
+        <h2 id="video-title">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit
+        </h2>
+        <p>
+          It is a long established fact that a reader will be distracted by the
+          readable content of a page when looking at its layout.
+        </p>
+
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/M7lc1UVf-VE?rel=0"
+            title="Video de apoio"
+            loading="lazy"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+
+      <section
+        class="media-feature container reveal"
+        aria-labelledby="media-feature-title"
+      >
+        <article class="media-card">
+          <img
+            src="assets/Container (1).png"
+            alt="Imagem de onda no mar"
+            class="side-image"
+            loading="lazy"
+          />
+          <div class="media-text">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit
+              voluptatum voluptatibus aperiam cum quasi repudiandae nostrum, sed
+              amet quam maiores eum consectetur ipsa dolores quis ducimus, iusto
+              dicta consequuntur facere!
+            </p>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Molestiae, quia! Cumque ipsum harum fuga perferendis autem
+              incidunt dolorem voluptatum illo, quis explicabo.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section
+        class="slider-section container reveal"
+        aria-labelledby="slider-title"
+      >
+        <div class="slider" data-slider>
+          <div class="slider-track" data-slider-track>
+            <figure class="slide is-active">
+              <img
+                src="assets/Container (2).png"
+                alt="Estrada entre arvores"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="slide">
+              <img
+                src="assets/Container.png"
+                alt="Ilustracao da plataforma"
+                loading="lazy"
+              />
+            </figure>
+            <figure class="slide">
+              <img
+                src="assets/Background+Shadow.png"
+                alt="Tela de video em destaque"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+
+          <div class="slider-controls">
+            <button
+              class="icon-btn"
+              data-prev
+              type="button"
+              aria-label="Slide anterior"
+            >
+              <span aria-hidden="true">&lsaquo;</span>
+            </button>
+            <div class="dots" data-dots></div>
+            <button
+              class="icon-btn"
+              data-next
+              type="button"
+              aria-label="Proximo slide"
+            >
+              <span aria-hidden="true">&rsaquo;</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="highlight container reveal"
+        aria-labelledby="highlight-title"
+      >
+        <p>
+          Lorem, ipsum dolor sit amet consectetur adipisicing elit. Labore nihil
+          corporis suscipit soluta dolorem id consectetur, tenetur nesciunt
+          ducimus maiores sequi veritatis nostrum, esse eaque delectus ea
+          laboriosam repellendus! Ipsum nobis, mollitia facilis praesentium
+          cupiditate quidem eaque itaque nulla ab obcaecati sapiente sequi
+          porro, totam, non molestias excepturi explicabo adipisci deleniti
+          architecto animi!
+        </p>
+      </section>
+
+      <section class="cards container reveal" aria-labelledby="cards-title">
+        <div class="cards-grid">
+          <article class="interactive-card" data-card>
+            <span class="card-mark" aria-hidden="true">?</span>
+            <h3 class="sr-only">Modulo A</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe
+              excepturi, dolores perspiciatis commodi eum dolore nesciunt
+              tempore similique at quas.
+            </p>
+            <button type="button" class="btn btn-ghost" data-card-toggle>
+              Abrir
+            </button>
+          </article>
+
+          <article class="interactive-card is-open" data-card>
+            <span class="card-mark" aria-hidden="true">?</span>
+            <h3 class="sr-only">Modulo B</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe
+              excepturi, dolores perspiciatis commodi eum dolore nesciunt
+              tempore similique at quas.
+            </p>
+            <button type="button" class="btn btn-ghost" data-card-toggle>
+              Fechar
+            </button>
+          </article>
+
+          <article class="interactive-card" data-card>
+            <span class="card-mark" aria-hidden="true">?</span>
+            <h3 class="sr-only">Modulo C</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Saepe
+              excepturi, dolores perspiciatis commodi eum dolore nesciunt
+              tempore similique at quas.
+            </p>
+            <button type="button" class="btn btn-ghost" data-card-toggle>
+              Abrir
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="audio-activity container reveal"
+        aria-labelledby="audio-title"
+      >
+        <h2 id="audio-title">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit
+        </h2>
+        <p>
+          It is a long established fact that a reader will be distracted by the
+          readable content of a page when looking at its layout.
+        </p>
+
+        <article class="audio-player" aria-label="Player de audio">
+          <audio
+            data-audio
+            src="https://cdn.pixabay.com/audio/2022/03/15/audio_c8f4f8d6df.mp3"
+          ></audio>
+          <button
+            class="icon-btn play-btn"
+            data-audio-toggle
+            type="button"
+            aria-label="Reproduzir audio"
+          >
+            <span data-play-icon>▶</span>
+          </button>
+
+          <label class="audio-progress-label" for="audio-progress"
+            >Progresso do audio</label
+          >
+          <input
+            id="audio-progress"
+            data-audio-progress
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+          />
+
+          <span class="audio-time" data-audio-time>00:00</span>
+
+          <button
+            class="audio-icon"
+            data-audio-mute
+            type="button"
+            aria-label="Silenciar audio"
+          >
+            <span aria-hidden="true">🔊</span>
+          </button>
+
+          <label class="audio-progress-label" for="audio-volume">Volume</label>
+          <input
+            id="audio-volume"
+            data-audio-volume
+            type="range"
+            min="0"
+            max="100"
+            value="70"
+          />
+
+          <button
+            class="audio-icon"
+            data-audio-settings
+            type="button"
+            aria-label="Configuracoes"
+          >
+            <span aria-hidden="true">⚙</span>
+          </button>
+        </article>
+      </section>
+
+      <section
+        class="activity container reveal"
+        aria-labelledby="discursive-title"
+      >
+        <article class="activity-card" data-discursive>
+          <header class="activity-header">
+            <div class="activity-header-top">
+              <img
+                class="activity-badge"
+                src="assets/Overlay.png"
+                alt=""
+                aria-hidden="true"
+              />
+              <h2 id="discursive-title">Atividade discursiva</h2>
+            </div>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </header>
+
+          <label class="sr-only" for="discursive-answer"
+            >Digite sua resposta</label
+          >
+          <textarea
+            id="discursive-answer"
+            data-discursive-input
+            placeholder="Digite sua resposta aqui..."
+            rows="5"
+          ></textarea>
+
+          <div class="activity-actions">
+            <button
+              type="button"
+              class="btn btn-muted"
+              data-discursive-submit
+              disabled
+            >
+              Responder
+            </button>
+            <button
+              type="button"
+              class="btn btn-dark"
+              data-discursive-edit
+              disabled
+            >
+              Alterar
+            </button>
+          </div>
+
+          <div
+            class="feedback feedback-success"
+            data-discursive-feedback
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          >
+            <button
+              type="button"
+              class="feedback-close"
+              data-feedback-close
+              aria-label="Fechar feedback"
+            >
+              ×
+            </button>
+            <strong>E isso ai!</strong>
+            <p data-feedback-message>
+              Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+              commodi odio maiores accusamus aspernatur consequatur ipsam
+              dignissimos magnam hic, velit est.
+            </p>
+          </div>
+        </article>
+      </section>
+
+      <section
+        class="activity container reveal"
+        aria-labelledby="objective-title"
+      >
+        <article class="activity-card" data-objective>
+          <header class="activity-header">
+            <div class="activity-header-top">
+              <img
+                class="activity-badge"
+                src="assets/Overlay (1).png"
+                alt=""
+                aria-hidden="true"
+              />
+              <h2 id="objective-title">Atividade objetiva</h2>
+            </div>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </header>
+
+          <fieldset class="options" data-objective-options>
+            <legend class="sr-only">Selecione uma alternativa</legend>
+
+            <label class="option-item">
+              <input type="checkbox" name="objective" value="A" />
+              <span
+                >A) Lorem Ipsum is simply dummy text of the printing and
+                typesetting industry.</span
+              >
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" name="objective" value="B" />
+              <span
+                >B) Lorem Ipsum is simply dummy text of the printing and
+                typesetting industry.</span
+              >
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" name="objective" value="C" />
+              <span
+                >C) Lorem Ipsum is simply dummy text of the printing and
+                typesetting industry.</span
+              >
+            </label>
+
+            <label class="option-item">
+              <input type="checkbox" name="objective" value="D" />
+              <span
+                >D) Lorem Ipsum is simply dummy text of the printing and
+                typesetting industry.</span
+              >
+            </label>
+          </fieldset>
+
+          <div class="activity-actions">
+            <button
+              type="button"
+              class="btn btn-muted"
+              data-objective-submit
+              disabled
+            >
+              Responder
+            </button>
+            <button
+              type="button"
+              class="btn btn-dark"
+              data-objective-edit
+              disabled
+            >
+              Alterar
+            </button>
+          </div>
+
+          <div
+            class="feedback feedback-warning"
+            data-objective-feedback
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            hidden
+          >
+            <button
+              type="button"
+              class="feedback-close"
+              data-feedback-close
+              aria-label="Fechar feedback"
+            >
+              ×
+            </button>
+            <p data-feedback-message></p>
+          </div>
+        </article>
+      </section>
+
+      <section class="faq container reveal" aria-labelledby="faq-title">
+        <h2 id="faq-title">Perguntas frequentes</h2>
+        <p>
+          Lorem Ipsum is simply dummy text of the printing and typesetting
+          industry.
+        </p>
+
+        <div class="faq-list">
+          <details open>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </summary>
+            <p>
+              It is a long established fact that a reader will be distracted by
+              the readable content of a page when looking at its layout.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </summary>
+            <p>
+              O fluxo foi pensado para manter foco no aprendizado e reduzir
+              friccao durante as atividades.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </summary>
+            <p>
+              Os componentes respondem em mobile e desktop, preservando
+              hierarquia visual.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Lorem Ipsum is simply dummy text of the printing and typesetting
+              industry.
+            </summary>
+            <p>
+              A pagina usa HTML semantico, foco visivel e suporte a navegacao
+              por teclado.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <img src="assets/Logo (1).png" alt="DOT Digital Group" />
+        <p>&copy; 2026 DOT Digital Group. Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
